@@ -1,0 +1,38 @@
+# WorkItBetter proto
+
+`workItBetter.sh` is a Bash automation script that generates a complete yearly folder structure with Markdown daily files .
+
+
+## 🧭 Scope
+
+The goal is to simplify journaling, note-taking, or structured data entry for each day of the year — with automatic folder creation by month and pre-filled templates.
+
+Each generated file is based on a language-specific template:
+- `base_ita.mkd` → Italian version
+- `base_en.mkd` → English version
+
+
+## ⚙️ Usage
+
+Run interactively or with options:
+
+```bash
+# Interactive
+./workItBetter.bash
+
+# With parameters
+./workItBetter.bash --year 2026 --lang eng
+./workItBetter.bash --lang ita
+```
+
+## 🚀 Future Development
+In future versions:
+- Create a .ps1 version of the script
+- Add a broader multilingual support
+- Developt a GUI both as:
+    - 📱 Desktop application
+    - 🌐 Web application (pwa)
+
+## 🧪 Test Required
+- ✅ Check compatibility with Linux
+- ✅ Check compatibility with macOS

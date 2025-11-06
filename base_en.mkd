@@ -1,0 +1,75 @@
+# %DATE%
+
+## 🎯 Todo
+### 🔴 High Priority
+- [ TEXT ]
+
+### 🟡 Medium Priority
+- [ TEXT ]
+
+### 🟢 Low Priority
+- [ TEXT ]
+
+## ✅ Completed
+### 🕘 Morning
+- TEXT
+
+### 🕐 Afternoon
+- TEXT
+
+### 🕗 Evening
+- TEXT
+
+## 📊 Overview
+### Main goal of the day
+- TEXT
+
+## 🎯 Todo
+### 🔴 High Priority
+- [TEXT]
+
+### 🟡 Medium Priority
+- [TEXT]
+
+### 🟢 Low Priority
+- [TEXT]
+
+## ✅ Done
+### 🕘 Morning
+-TEXT
+
+### 🕐 Afternoon
+-TEXT
+
+### 🕗 Evening
+-TEXT
+
+## ⚠️ Issues / Blocks
+
+### 🚨 Active Issues
+
+1.
+   - **Title:** [Short and descriptive title]
+   - **Opened on:** DATE
+   - **Description:** TEXT
+
+### 🎫 Closed Issues
+
+1.
+   - **Title:** [Short and descriptive title]
+   - **Opened on:** DATE
+   - **Closed on:** DATE
+   - **Description:** TEXT
+
+## 💡 Notes & Ideas
+1. TEXT
+
+## 🔄 Retrospective
+### What went well:
+- TEXT
+
+### What could be improved:
+- TEXT
+
+### Actions for tomorrow:
+- TEXT

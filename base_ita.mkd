@@ -1,0 +1,76 @@
+# %DATE%
+
+## 🎯 Todo
+### 🔴 Alta Priorità
+- [TEXT]
+
+### 🟡 Media Priorità
+- [TEXT]
+
+### 🟢 Bassa Priorità
+- [TEXT]
+
+## ✅ Completato
+### 🕘 Mattina
+- TEXT
+
+### 🕐 Pomeriggio
+- TEXT
+
+### 🕗 Sera
+- TEXT
+
+## 📊 Overview
+### Obiettivo principale del giorno
+- ...
+
+## 🎯 Todo
+### 🔴 Alta Priorità
+- [TEXT]
+
+### 🟡 Media Priorità
+- [TEXT]
+
+### 🟢 Bassa Priorità
+- [TEXT]
+
+## ✅ Done
+### 🕘 Mattina
+- TEXT
+
+### 🕐 Pomeriggio
+- TEXT
+
+### 🕗 Sera
+- TEXT
+
+## ⚠️ Issues/Blocchi
+
+### 🚨 Issue Attive
+
+1.
+   - **Titolo:** [Titolo breve e descrittivo]
+   - **Data apertura:** DATE
+   - **Descrizione:** TEXT
+
+
+### 🎫 Issue Chiuse
+
+1.
+   - **Titolo:** [Titolo breve e descrittivo]
+   - **Aperto il:** DATE
+   - **Chiuso il:** DATE
+   - **Descrizione:** TEXT
+
+## 💡 Appunti & Idee
+1. TEXT
+
+## 🔄 Retrospettiva
+### Cosa è andato bene:
+- TEXT
+
+### Cosa migliorare:
+- TEXT
+
+### Azioni per domani:
+- TEXT
