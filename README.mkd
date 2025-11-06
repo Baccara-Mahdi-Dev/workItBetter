@@ -18,17 +18,18 @@ Run interactively or with options:
 
 ```bash
 # Interactive
-./workItBetter.bash
+./workItBetter.sh
 
 # With parameters
-./workItBetter.bash --year 2026 --lang eng
-./workItBetter.bash --lang ita
+./workItBetter.sh --year 2026 --lang eng
+./workItBetter.sh --lang ita
 ```
 
 ## 🚀 Future Development
 In future versions:
 - Create a .ps1 version of the script
 - Add a broader multilingual support
+- Add --q or --quiet to run it without user input
 - Developt a GUI both as:
     - 📱 Desktop application
     - 🌐 Web application (pwa)
@@ -36,3 +37,4 @@ In future versions:
 ## 🧪 Test Required
 - ✅ Check compatibility with Linux
 - ✅ Check compatibility with macOS
+
